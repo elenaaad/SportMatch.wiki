@@ -1,6 +1,6 @@
 ## Sportmatch - procesul de dezvoltare software
 
-*  User Stories - [link](https://github.com/elenaaad/SportMatch/wiki/User-Stories) + backlog creation - link
+*  User Stories - [link](https://github.com/elenaaad/SportMatch/wiki/User-Stories) + backlog creation using [Trello](https://trello.com/b/4HOrwaBf/sportmatch)
 *  [UML](https://github.com/elenaaad/SportMatch/blob/main/SportMatch%20Flowchart.png) + [ERD](https://github.com/elenaaad/SportMatch/blob/main/SportMatch%20diagram.png)
 *  Source control cu git (branch creation, merge/rebase, pull requests, minim 10 commits) - totul se poate vedea [aici](https://github.com/elenaaad/SportMatch)
 * Teste automate:
