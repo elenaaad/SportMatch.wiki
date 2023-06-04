@@ -5,4 +5,4 @@
 *  Source control cu git (branch creation, merge/rebase, pull requests, minim 10 commits) - totul se poate vedea [aici](https://github.com/elenaaad/SportMatch)
 * Teste automate:
 *  Bug reporting si rezolvare cu pull request: [issues](https://github.com/elenaaad/SportMatch/issues?q=is%3Aissue+is%3Aclosed)
-* 
+* Folosirea unui tool de AI - exemple: [link 1, ](https://chat.openai.com/share/be46fa3c-6036-434b-979a-8969db3306e2) [link 2](https://chat.openai.com/share/df2c7987-f8a6-4ff9-8f68-c0d7148b60b5)
