@@ -3,7 +3,7 @@
 *  User Stories - [link](https://github.com/elenaaad/SportMatch/wiki/User-Stories) + backlog creation using [Trello](https://trello.com/b/4HOrwaBf/sportmatch) - screenshot [aici](https://github.com/elenaaad/SportMatch/blob/main/TrelloScreenshot.jpg)
 *  [UML](https://github.com/elenaaad/SportMatch/blob/main/SportMatch%20Flowchart.png) + [ERD](https://github.com/elenaaad/SportMatch/blob/main/SportMatch%20diagram.png)
 *  Source control cu git (branch creation, merge/rebase, pull requests, minim 10 commits) - totul se poate vedea [aici](https://github.com/elenaaad/SportMatch)
-* Teste automate:
+* [Inregistrarea aplicatiei](https://youtu.be/jjh88N-Xm8w)
 * Bug reporting si rezolvare cu pull request: [issues](https://github.com/elenaaad/SportMatch/issues?q=is%3Aissue+is%3Aclosed)
 * Refactoring, code standards: redenumire a variabilelor, metodelor, claselor sau altor elemente pentru a fi [sugestive](https://github.com/elenaaad/SportMatch/tree/main/app/src/main/java/com/example/sportmatch), folosirea claselor ChildAdapter, ParentAdapter, fisiere xml pentru Nested Recycler View, RecyclerView si CardView pentru toate cele trei feed-uri [adapter](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/java/com/example/sportmatch/ChildAdapter.java), [NestedRecylerRow](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/res/layout/main_recycler_row_item.xml) si [EventCard](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/res/layout/registered_event_item.xml).
 * Comentarii cod: cateva exemple [aici](https://github.com/elenaaad/SportMatch/blob/main/SSComments.docx)
