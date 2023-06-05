@@ -10,4 +10,4 @@
 * Design patterns: Adapter [aici](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/java/com/example/sportmatch/ChildAdapter.java) si [aici](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/java/com/example/sportmatch/EventAdapter.java) si MVC:
  [Model](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/java/com/example/sportmatch/Event.java) ( clasa care conține datele evenimentelor ), [View](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/java/com/example/sportmatch/AdminEventsActivity.java) ( responsabil de afișarea cardurilor de evenimente in feed ), [Controller](https://github.com/elenaaad/SportMatch/blob/main/app/src/main/java/com/example/sportmatch/EventAdapter.java) ( manipularea datelor evenimentelor )
 * Folosirea unui tool de AI - exemple: [link 1, ](https://chat.openai.com/share/be46fa3c-6036-434b-979a-8969db3306e2) [link 2](https://chat.openai.com/share/df2c7987-f8a6-4ff9-8f68-c0d7148b60b5)
-*Folosirea unui build tool: am folosit [Gradle](https://gradle.org/) in Android Studio
+* Folosirea unui build tool: am folosit [Gradle](https://gradle.org/) in Android Studio
