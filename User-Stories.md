@@ -1,13 +1,17 @@
-1. “Aplicatia ofera un mod facil de a-mi putea gasi un grup cu care sa joc sportul meu preferat, volei”
-2. “Am putut comunica eficient cu membrii echipei cu ajutorul chatului”
-3. “Am putut vedea toate evenimentele la care particip in pagina destinata, si pe cele la care am fost admin si asta m-a ajutat in a-mi gestiona activitatile”
-4. “Apreciez varietatea jocurilor, sunt intr-adevar numeroase variante din care pot alege”
-5. “Consider ca design-ul aplicatiei este foarte sugestiv si placut ochiului”
-6. “Unele locatii din aplicatie sunt fie gresite, fie indisponibile”
-7. “Am recomandat aplicatia si prietenilor mei pentru a o putea folosi impreuna cand vrem sa jucam fotbal”
-8. “Mi-as fi dorit sa pot da recenzii terenurilor deja vizitate in cadrul aplicatiei pentru ca alti utilizatori sa poata sa-si formeze o parere inainte de a rezerva”
-9. “Un feature foarte interesant este ca pot vedea pe harta locatiile inregistrare in aplicatie si ma pot folosi de aceasta pentru a ajunge mai usor la destinatie si pentru a gasi mai usor cel mai apropiat teren de mine”
-10. “Mi-a fost foarte de folos sa primesc notificari de fiecare data cand apare o cerere de membru sau un mesaj nou.”
+1."As a user I want to communicate efficiently with the members of the team using the chat so I can be in touch with their new ideas about the game."
+
+2."As a user I want to be able to view all events I participate in or I am admin of, on the specific pages, so that I'm able to manage my schedule better."
+
+3."As a user I could see all the events I participate in on the specific page, and the pages I was admin making it easy to manage my activities."
+
+4."As a user I could choose from various sports being easy to get fit."
+
+5."As a user I can review the fields I played on before, being easy for other users to create an opinion for themselves about the field"
+
+6.“As a user I can see the locations of the fields on the map being easy for me to find the nearest field to me.”
+
+7.“As a user if I am getting a message or a request about joining a group I will get notifications so it’s easy for me to manage the app.”
+
 
 
 
